@@ -120,7 +120,7 @@ ph_s9_chart <- here::here("outputs", "income_over_time.png")
   #g. rename the placeholders to be referenced later in the script (to tell officer where to paste each item)
   #h. to apply the slide master to a slide, exit the slide master, then create a new slide and apply that layout. layouts can be renamed in slide master
   #i. it is important to note that no pin icons appear next to any of the slides when in slide master. if they do, then right click it and select 'preserve master', but do not delete 
-template <- officer::read_pptx(path = here::here("data", "templates", "powerpoint_template.pptx"))
+template <- officer::read_pptx(path = here::here("templates", "powerpoint_template.pptx"))
 
 #5. add placeholders (ph's) to slide############################################
 template %>% officer::layout_properties()
